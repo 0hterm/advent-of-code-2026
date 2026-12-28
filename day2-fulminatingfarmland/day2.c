@@ -94,8 +94,6 @@ int main(int argc, char **argv) {
         map[i].val = i;
     }
 
-    int total_steps = 0;
-
     /*for (int i=0; i<map_n; i++) {
         printf("k: %c \t v: %d\n", map[i].key, map[i].val);
     }*/
