@@ -1,5 +1,5 @@
 // 2026 Advent of Code Day One - Dusty Shed
-// (Completed: N/A)
+// (Completed: December 28 2026)
 // Identify the three most common IDs in input.txt
 
 // Plan:
